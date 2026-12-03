@@ -1,0 +1,30 @@
+$ DATABASE_URL=<task-local temporary sqlite> alembic upgrade head
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+
+$ DATABASE_URL=<task-local temporary sqlite> alembic downgrade -1
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0001_enterprise_change_requests -> , Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running downgrade 0001_enterprise_change_requests -> , Create the local CRM adapter profile, change request, and outbox tables.
+
+$ DATABASE_URL=<task-local temporary sqlite> alembic upgrade head
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+
+$ DATABASE_URL=<task-local temporary sqlite> alembic current
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+0001_enterprise_change_requests (head)

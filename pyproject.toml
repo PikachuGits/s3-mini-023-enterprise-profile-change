@@ -1,0 +1,13 @@
+[project]
+name = "s3-mini-023-enterprise-change-requests"
+version = "0.1.0"
+description = "Enterprise profile change request API for ClawHunt task 2131"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
