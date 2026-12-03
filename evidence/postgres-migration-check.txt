@@ -28,3 +28,35 @@ INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
 INFO  [alembic.runtime.migration] Will assume transactional DDL.
 INFO  [alembic.runtime.migration] Will assume transactional DDL.
 0001_enterprise_change_requests (head)
+
+===== re-verify 2026-12-03 09:35:55 on commit 8a1fd2d =====
+$ alembic upgrade head (isolated PostgreSQL database verify_2131)
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+
+$ alembic downgrade -1
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0001_enterprise_change_requests -> , Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running downgrade 0001_enterprise_change_requests -> , Create the local CRM adapter profile, change request, and outbox tables.
+
+$ alembic upgrade head (repeat)
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_enterprise_change_requests, Create the local CRM adapter profile, change request, and outbox tables.
+
+$ alembic current
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+0001_enterprise_change_requests (head)

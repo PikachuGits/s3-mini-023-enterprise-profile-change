@@ -1,14 +1,30 @@
 [task-test] cwd=/Users/dongzhuo/Desktop/自建应用/ClawHunt/tasks/2131-S3-MINI-023/
 ============================= test session starts ==============================
-platform darwin -- Python 3.13.12, pytest-8.4.2, pluggy-1.7.0
+platform darwin -- Python 3.13.12, pytest-8.4.2, pluggy-1.7.0 -- /Users/dongzhuo/Desktop/自建应用/ClawHunt/tasks/2131-S3-MINI-023/.venv/bin/python
+cachedir: .pytest_cache
 rootdir: /Users/dongzhuo/Desktop/自建应用/ClawHunt/tasks/2131-S3-MINI-023
 configfile: pyproject.toml
 testpaths: tests
 plugins: anyio-4.16.0
-collected 17 items
+collecting ... collected 17 items
 
-tests/test_enterprise_change_requests.py ................                [ 94%]
-tests/test_migration_roundtrip.py .                                      [100%]
+tests/test_enterprise_change_requests.py::test_get_enterprise_returns_only_member_profile_fields PASSED [  5%]
+tests/test_enterprise_change_requests.py::test_submit_generates_server_side_diff_and_outbox PASSED [ 11%]
+tests/test_enterprise_change_requests.py::test_no_change_values_return_422_no_changes PASSED [ 17%]
+tests/test_enterprise_change_requests.py::test_empty_change_object_returns_422_no_changes PASSED [ 23%]
+tests/test_enterprise_change_requests.py::test_second_pending_request_returns_409 PASSED [ 29%]
+tests/test_enterprise_change_requests.py::test_cancel_pending_request_and_allow_next_submission PASSED [ 35%]
+tests/test_enterprise_change_requests.py::test_cancel_non_pending_request_returns_409 PASSED [ 41%]
+tests/test_enterprise_change_requests.py::test_current_request_returns_latest_status_and_rejection_reason PASSED [ 47%]
+tests/test_enterprise_change_requests.py::test_non_editable_fields_return_contract_422[legal_name] PASSED [ 52%]
+tests/test_enterprise_change_requests.py::test_non_editable_fields_return_contract_422[unified_social_credit_code] PASSED [ 58%]
+tests/test_enterprise_change_requests.py::test_non_editable_fields_return_contract_422[member_level] PASSED [ 64%]
+tests/test_enterprise_change_requests.py::test_non_enterprise_admin_is_forbidden PASSED [ 70%]
+tests/test_enterprise_change_requests.py::test_missing_authenticated_identity_is_unauthorized PASSED [ 76%]
+tests/test_enterprise_change_requests.py::test_current_request_is_tenant_scoped PASSED [ 82%]
+tests/test_enterprise_change_requests.py::test_invalid_enum_and_size_limits_are_rejected PASSED [ 88%]
+tests/test_enterprise_change_requests.py::test_contact_and_unsafe_markup_patterns_are_rejected PASSED [ 94%]
+tests/test_migration_roundtrip.py::test_alembic_upgrade_and_downgrade_roundtrip PASSED [100%]
 
 =============================== warnings summary ===============================
 .venv/lib/python3.13/site-packages/fastapi/testclient.py:1
@@ -16,4 +32,4 @@ tests/test_migration_roundtrip.py .                                      [100%]
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 17 passed, 1 warning in 0.30s =========================
+======================== 17 passed, 1 warning in 0.18s =========================
